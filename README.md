@@ -15,12 +15,12 @@ Thanks for visiting here. Follow for more open-source and AI work I'm part of.
 
 ## Popular OSS work
 
-*20+ merged PRs across Google, Meta, Microsoft, Grafana Labs, T3 and more (290k★ combined).*
+*20+ PRs landed upstream across Google, Meta, Microsoft, Grafana Labs, T3 and more (290k+★ combined).*
 
-| Company | Merged PRs | Projects |
+| Company | PRs landed | Projects |
 |:--|:--:|:--|
 | <img src="https://github.com/google.png?size=40" width="20" height="20" align="absmiddle"> **Google** | 6 | [go-containerregistry](https://github.com/google/go-containerregistry), [cel-go](https://github.com/cel-expr/cel-go), [osv-scanner](https://github.com/google/osv-scanner) |
-| <img src="https://github.com/facebook.png?size=40" width="20" height="20" align="absmiddle"> **Meta** | 6 | [Lexical](https://github.com/facebook/lexical), [BoTorch](https://github.com/meta-pytorch/botorch), [Docusaurus](https://github.com/facebook/docusaurus), [TorchFT](https://github.com/meta-pytorch/torchft) |
+| <img src="https://github.com/facebook.png?size=40" width="20" height="20" align="absmiddle"> **Meta** | 7 | [Faiss](https://github.com/facebookresearch/faiss), [Lexical](https://github.com/facebook/lexical), [BoTorch](https://github.com/meta-pytorch/botorch), [Docusaurus](https://github.com/facebook/docusaurus), [TorchFT](https://github.com/meta-pytorch/torchft) |
 | <img src="https://github.com/microsoft.png?size=40" width="20" height="20" align="absmiddle"> **Microsoft** | 3 | [ONNX Runtime](https://github.com/microsoft/onnxruntime), [Playwright for Python](https://github.com/microsoft/playwright-python), [Azure CLI](https://github.com/Azure/azure-cli) |
 | <img src="https://github.com/grafana.png?size=40" width="20" height="20" align="absmiddle"> **Grafana Labs** | 3 | [k6](https://github.com/grafana/k6) |
 | <img src="https://github.com/pingdotgg.png?size=40" width="20" height="20" align="absmiddle"> **T3** | 2 | [T3 Code](https://github.com/pingdotgg/t3code) |
@@ -49,6 +49,10 @@ Thanks for visiting here. Follow for more open-source and AI work I'm part of.
 - [PR #2808](https://github.com/google/osv-scanner/pull/2808) - Removed duplicate vulnerability queries in bulk scans, keeping result order.
 
 ### Meta
+
+#### <img src="https://github.com/facebook.png?size=32" width="24" height="24" align="absmiddle"> [facebookresearch/faiss](https://github.com/facebookresearch/faiss)
+
+- [PR #5676](https://github.com/facebookresearch/faiss/pull/5676) - Fixed CPU Jensen–Shannon distance for sparse vectors, preventing HNSW searches from missing neighbors. [Landed upstream](https://github.com/facebookresearch/faiss/commit/f9a654e5a8f9c641822a482f59911bbc697697ae) and shipped in [Faiss v1.16.1](https://github.com/facebookresearch/faiss/releases/tag/v1.16.1).
 
 #### <img src="https://github.com/facebook.png?size=32" width="24" height="24" align="absmiddle"> [facebook/lexical](https://lexical.dev/) (24k★)
 
