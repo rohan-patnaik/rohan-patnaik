@@ -13,7 +13,22 @@ Thanks for visiting here. Follow for more open-source and AI work I'm part of.
 
 ---
 
-## Selected open-source contributions
+## Current Projects
+
+
+- <img src="assets/codebloom-logo.png" width="18" height="18" alt="Codebloom" align="absmiddle"> [Codebloom](https://github.com/rohan-patnaik/codebloom) : See any codebase bloom into a mind map, with call arrows across files. On VS Code, Open VSX & JetBrains.
+- 🔌 [subpool](https://github.com/rohan-patnaik/subpool) : Your Claude, ChatGPT and Gemini subscriptions as one fast API: a single Rust binary with a built-in dashboard.
+- 📅 [OpenCalendly](https://opencalendly.com) : Open-source Calendly: share a link, take 1:1 or team bookings, synced to your calendar.
+- 📄 [ZenPDF](https://thezenpdf.vercel.app) : Clean, open-source PDF workbench with practical tools and transparent usage limits.
+- <img src="assets/gogcli-plus-google-g.png" width="18" height="18" alt="Google G" align="absmiddle"> [gogcli-plus](https://github.com/rohan-patnaik/gogcli-plus) : Supercharge gogcli with Drive reports, local↔Drive sync and contact deduplication.
+- 📘 [Paperloop](https://mypaperloop.vercel.app) : Explore Ilya Sutskever’s must-read AI papers in a Minecraft-style mini world.
+- ඞ [Pasture Imposters](https://pasture-imposters-web.pages.dev) : Among Us on a Pokémon-style farm: make your avatar and catch the imposter.
+- Ⓩ [ZenPDF for Omarchy](https://omarchyplugins.com/plugin.html?id=io.github.rohan-patnaik.zenpdf) : An offline-first Acrobat alternative for Omarchy and Arch Linux, in the works.
+- 🃏 [Solitaire](https://omarchyplugins.com/plugin.html?id=io.github.rohan-patnaik.solitaire) : Five classic solitaire games, offline and ad-free, for Omarchy.
+- ◎ [Orbit](https://omarchyplugins.com/plugin.html?id=io.github.rohan-patnaik.window-switcher) : A better Alt+Tab for Omarchy: macOS icons, Windows 7 stacks or a Windows 11 grid.
+- 🎨 [Chromarchy](https://github.com/rohan-patnaik/Chromarchy) : A local-first Photoshop alternative for Omarchy and Arch Linux, in the works.
+
+## Popular OSS work
 
 | Organization | Projects where my PRs landed |
 |:--|:--|
@@ -122,21 +137,6 @@ Thanks for visiting here. Follow for more open-source and AI work I'm part of.
 - [PR #4504](https://github.com/Unstructured-IO/unstructured/pull/4504) - Kept element IDs and source metadata intact when reloading Unstructured's own JSON output.
 
 </details>
-
-## Current Projects
-
-
-- <img src="assets/codebloom-logo.png" width="18" height="18" alt="Codebloom" align="absmiddle"> [Codebloom](https://github.com/rohan-patnaik/codebloom) : See any codebase bloom into a mind map, with call arrows across files. On VS Code, Open VSX & JetBrains.
-- 🔌 [subpool](https://github.com/rohan-patnaik/subpool) : Your Claude, ChatGPT and Gemini subscriptions as one fast API: a single Rust binary with a built-in dashboard.
-- 📅 [OpenCalendly](https://opencalendly.com) : Open-source Calendly: share a link, take 1:1 or team bookings, synced to your calendar.
-- 📄 [ZenPDF](https://thezenpdf.vercel.app) : Clean, open-source PDF workbench with practical tools and transparent usage limits.
-- <img src="assets/gogcli-plus-google-g.png" width="18" height="18" alt="Google G" align="absmiddle"> [gogcli-plus](https://github.com/rohan-patnaik/gogcli-plus) : Supercharge gogcli with Drive reports, local↔Drive sync and contact deduplication.
-- 📘 [Paperloop](https://mypaperloop.vercel.app) : Explore Ilya Sutskever’s must-read AI papers in a Minecraft-style mini world.
-- ඞ [Pasture Imposters](https://pasture-imposters-web.pages.dev) : Among Us on a Pokémon-style farm: make your avatar and catch the imposter.
-- Ⓩ [ZenPDF for Omarchy](https://omarchyplugins.com/plugin.html?id=io.github.rohan-patnaik.zenpdf) : An offline-first Acrobat alternative for Omarchy and Arch Linux, in the works.
-- 🃏 [Solitaire](https://omarchyplugins.com/plugin.html?id=io.github.rohan-patnaik.solitaire) : Five classic solitaire games, offline and ad-free, for Omarchy.
-- ◎ [Orbit](https://omarchyplugins.com/plugin.html?id=io.github.rohan-patnaik.window-switcher) : A better Alt+Tab for Omarchy: macOS icons, Windows 7 stacks or a Windows 11 grid.
-- 🎨 [Chromarchy](https://github.com/rohan-patnaik/Chromarchy) : A local-first Photoshop alternative for Omarchy and Arch Linux, in the works.
 
 ### 🛠 Tech Stack
 
