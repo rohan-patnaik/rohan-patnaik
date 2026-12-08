@@ -13,20 +13,20 @@ Thanks for visiting here. Follow for more open-source and AI work I'm part of.
 
 ---
 
-## Popular OSS work
+## Selected open-source contributions
 
-*20+ PRs landed upstream across Google, Meta, Microsoft, Grafana Labs, T3 and more (290k+★ combined).*
+| Organization | Projects where my PRs landed |
+|:--|:--|
+| <img src="https://github.com/google.png?size=40" width="20" height="20" align="absmiddle"> **Google** | [go-containerregistry](https://github.com/google/go-containerregistry), [cel-go](https://github.com/cel-expr/cel-go), [osv-scanner](https://github.com/google/osv-scanner) |
+| <img src="https://github.com/facebook.png?size=40" width="20" height="20" align="absmiddle"> **Meta** | [Faiss](https://github.com/facebookresearch/faiss), [Lexical](https://github.com/facebook/lexical), [BoTorch](https://github.com/meta-pytorch/botorch), [Docusaurus](https://github.com/facebook/docusaurus), [TorchFT](https://github.com/meta-pytorch/torchft) |
+| <img src="https://github.com/microsoft.png?size=40" width="20" height="20" align="absmiddle"> **Microsoft** | [ONNX Runtime](https://github.com/microsoft/onnxruntime), [Playwright for Python](https://github.com/microsoft/playwright-python), [Azure CLI](https://github.com/Azure/azure-cli) |
+| <img src="https://github.com/grafana.png?size=40" width="20" height="20" align="absmiddle"> **Grafana Labs** | [k6](https://github.com/grafana/k6) |
+| <img src="https://github.com/pingdotgg.png?size=40" width="20" height="20" align="absmiddle"> **T3** | [T3 Code](https://github.com/pingdotgg/t3code) |
+| <img src="https://github.com/openclaw.png?size=40" width="20" height="20" align="absmiddle"> **OpenClaw** | [gogcli](https://github.com/openclaw/gogcli) |
+| <img src="https://github.com/aaif-goose.png?size=40" width="20" height="20" align="absmiddle"> **Agentic AI Foundation** | [goose](https://github.com/aaif-goose/goose) |
+| <img src="https://github.com/Unstructured-IO.png?size=40" width="20" height="20" align="absmiddle"> **Unstructured** | [Unstructured](https://github.com/Unstructured-IO/unstructured) |
 
-| Company | PRs landed | Projects |
-|:--|:--:|:--|
-| <img src="https://github.com/google.png?size=40" width="20" height="20" align="absmiddle"> **Google** | 6 | [go-containerregistry](https://github.com/google/go-containerregistry), [cel-go](https://github.com/cel-expr/cel-go), [osv-scanner](https://github.com/google/osv-scanner) |
-| <img src="https://github.com/facebook.png?size=40" width="20" height="20" align="absmiddle"> **Meta** | 7 | [Faiss](https://github.com/facebookresearch/faiss), [Lexical](https://github.com/facebook/lexical), [BoTorch](https://github.com/meta-pytorch/botorch), [Docusaurus](https://github.com/facebook/docusaurus), [TorchFT](https://github.com/meta-pytorch/torchft) |
-| <img src="https://github.com/microsoft.png?size=40" width="20" height="20" align="absmiddle"> **Microsoft** | 3 | [ONNX Runtime](https://github.com/microsoft/onnxruntime), [Playwright for Python](https://github.com/microsoft/playwright-python), [Azure CLI](https://github.com/Azure/azure-cli) |
-| <img src="https://github.com/grafana.png?size=40" width="20" height="20" align="absmiddle"> **Grafana Labs** | 3 | [k6](https://github.com/grafana/k6) |
-| <img src="https://github.com/pingdotgg.png?size=40" width="20" height="20" align="absmiddle"> **T3** | 2 | [T3 Code](https://github.com/pingdotgg/t3code) |
-| <img src="https://github.com/openclaw.png?size=40" width="20" height="20" align="absmiddle"> **OpenClaw** | 2 | [gogcli](https://github.com/openclaw/gogcli) |
-| <img src="https://github.com/aaif-goose.png?size=40" width="20" height="20" align="absmiddle"> **Agentic AI Foundation** | 1 | [goose](https://github.com/aaif-goose/goose) |
-| <img src="https://github.com/Unstructured-IO.png?size=40" width="20" height="20" align="absmiddle"> **Unstructured** | 1 | [Unstructured](https://github.com/Unstructured-IO/unstructured) |
+[Browse more of my merged pull requests on GitHub](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Arohan-patnaik).
 
 <details open>
 <summary><b>What each PR did</b></summary>
