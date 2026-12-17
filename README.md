@@ -16,6 +16,7 @@ Thanks for visiting here. Follow for more open-source and AI work I'm part of.
 ## Current Projects
 
 
+- 👄 [LipType](https://github.com/rohan-patnaik/LipType) — Turn lip movements in muted videos into editable English captions, right on your computer.
 - <img src="assets/codebloom-logo.png" width="18" height="18" alt="Codebloom" align="absmiddle"> [Codebloom](https://github.com/rohan-patnaik/codebloom) : See any codebase bloom into a mind map, with call arrows across files. On VS Code, Open VSX & JetBrains.
 - 🔌 [subpool](https://github.com/rohan-patnaik/subpool) : Your Claude, ChatGPT and Gemini subscriptions as one fast API: a single Rust binary with a built-in dashboard.
 - 📅 [OpenCalendly](https://opencalendly.com) : Open-source Calendly: share a link, take 1:1 or team bookings, synced to your calendar.
