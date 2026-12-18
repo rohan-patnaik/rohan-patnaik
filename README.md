@@ -16,6 +16,7 @@ Thanks for visiting here. Follow for more open-source and AI work I'm part of.
 ## Current Projects
 
 
+- ⚡ [NeonLoop](https://github.com/rohan-patnaik/neonloop) — Use Gemini Neon in T3 Code and Zed and pick Low, Medium or High thinking. A fork of AGY at Home.
 - 💛 [Yoke](https://github.com/rohan-patnaik/Yoke) — Control your Linux desktop by voice or text with Gemini 4 Live and Gemini Decision 2. Built for Hyprland.
 - 👄 [LipType](https://github.com/rohan-patnaik/LipType) — Turn lip movements in muted videos into editable English captions, right on your computer.
 - <img src="assets/codebloom-logo.png" width="18" height="18" alt="Codebloom" align="absmiddle"> [Codebloom](https://github.com/rohan-patnaik/codebloom) : See any codebase bloom into a mind map, with call arrows across files. On VS Code, Open VSX & JetBrains.
