@@ -16,17 +16,17 @@ Thanks for visiting here. Follow for more open-source and AI work I'm part of.
 ## Current Projects
 
 
-- ⚡ [NeonLoop](https://github.com/rohan-patnaik/neonloop) — Use Gemini Neon in T3 Code and Zed and pick Low, Medium or High thinking. A fork of AGY at Home.
+- 🥫 **BiteInsight** — Scan Indian packaged foods to read ingredients and compare nutrition per serving or per 100 g. In development.
 - 💛 [Yoke](https://github.com/rohan-patnaik/Yoke) — Control your Linux desktop by voice or text with Gemini 4 Live and Gemini Decision 2. Built for Hyprland.
 - 👄 [LipType](https://github.com/rohan-patnaik/LipType) — Turn lip movements in muted videos into editable English captions, right on your computer.
 - <img src="assets/codebloom-logo.png" width="18" height="18" alt="Codebloom" align="absmiddle"> [Codebloom](https://github.com/rohan-patnaik/codebloom) : See any codebase bloom into a mind map, with call arrows across files. On VS Code, Open VSX & JetBrains.
-- 🔌 [subpool](https://github.com/rohan-patnaik/subpool) : Your Claude, ChatGPT and Gemini subscriptions as one fast API: a single Rust binary with a built-in dashboard.
+- 🔌 [Subpool](https://github.com/rohan-patnaik/subpool) : Your Claude, ChatGPT and Gemini subscriptions as one fast API: a single Rust binary with a built-in dashboard.
+- ⚡&nbsp;[NeonLoop](https://github.com/rohan-patnaik/neonloop) — Use Gemini Neon in T3 Code and Zed and pick Low, Medium or High thinking. A fork of AGY at Home.
 - 📅 [OpenCalendly](https://opencalendly.com) : Open-source Calendly: share a link, take 1:1 or team bookings, synced to your calendar.
 - 📄 [ZenPDF](https://thezenpdf.vercel.app) : Clean, open-source PDF workbench with practical tools and transparent usage limits.
 - <img src="assets/gogcli-plus-google-g.png" width="18" height="18" alt="Google G" align="absmiddle"> [gogcli-plus](https://github.com/rohan-patnaik/gogcli-plus) : Supercharge gogcli with Drive reports, local↔Drive sync and contact deduplication.
 - 📘 [Paperloop](https://mypaperloop.vercel.app) : Explore Ilya Sutskever’s must-read AI papers in a Minecraft-style mini world.
 - Ⓩ [ZenPDF for Omarchy](https://omarchyplugins.com/plugin.html?id=io.github.rohan-patnaik.zenpdf) : An offline-first Acrobat alternative for Omarchy and Arch Linux, in the works.
-- 🃏 [Solitaire](https://omarchyplugins.com/plugin.html?id=io.github.rohan-patnaik.solitaire) : Five classic solitaire games, offline and ad-free, for Omarchy.
 - ◎ [Orbit](https://omarchyplugins.com/plugin.html?id=io.github.rohan-patnaik.window-switcher) : A better Alt+Tab for Omarchy: macOS icons, Windows 7 stacks or a Windows 11 grid.
 
 ## Popular OSS work
