@@ -16,7 +16,7 @@ Thanks for visiting here. Follow for more open-source and AI work I'm part of.
 ## Current Projects
 
 
-- 🥫 **BiteInsight** — Scan Indian packaged foods to read ingredients and compare nutrition per serving or per 100 g. In development.
+- 🥫 [BiteInsight](https://github.com/rohan-patnaik/BiteInsight) — An offline food label scanner for Indian groceries.
 - 💛 [Yoke](https://github.com/rohan-patnaik/Yoke) — Control your Linux desktop by voice or text with Gemini 4 Live and Gemini Decision 2. Built for Hyprland.
 - 👄 [LipType](https://github.com/rohan-patnaik/LipType) — Turn lip movements in muted videos into editable English captions, right on your computer.
 - <img src="assets/codebloom-logo.png" width="18" height="18" alt="Codebloom" align="absmiddle"> [Codebloom](https://github.com/rohan-patnaik/codebloom) : See any codebase bloom into a mind map, with call arrows across files. On VS Code, Open VSX & JetBrains.
