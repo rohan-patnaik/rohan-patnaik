@@ -17,7 +17,7 @@ Thanks for visiting here. Follow for more open-source and AI work I'm part of.
 
 
 - <img src="assets/roomie-logo.png" width="18" height="18" alt="Roomie" align="absmiddle"> [Roomie](https://github.com/rohan-patnaik/roomie) : Install Linux next to Windows without a USB stick. Pick a system, choose how much space it gets, click Install.
-- 🥫 [BiteInsight](https://github.com/rohan-patnaik/BiteInsight) — An offline food label scanner for Indian groceries.
+- 🥫 [BiteInsight](https://github.com/rohan-patnaik/BiteInsight) — Helping Indian families see past packaging claims. Scan food labels, check ingredients and compare nutrition grades before you buy, even offline.
 - 💛 [Yoke](https://github.com/rohan-patnaik/Yoke) — Control your Linux desktop by voice or text with Gemini 4 Live and Gemini Decision 2. Built for Hyprland.
 - 👄 [LipType](https://github.com/rohan-patnaik/LipType) — Turn lip movements in muted videos into editable English captions, right on your computer.
 - <img src="assets/codebloom-logo.png" width="18" height="18" alt="Codebloom" align="absmiddle"> [Codebloom](https://github.com/rohan-patnaik/codebloom) : See any codebase bloom into a mind map, with call arrows across files. On VS Code, Open VSX & JetBrains.
