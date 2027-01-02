@@ -17,8 +17,8 @@ Thanks for visiting here. Follow for more open-source and AI work I'm part of.
 
 
 - <img src="assets/roomie-logo.png" width="18" height="18" alt="Roomie" align="absmiddle"> [Roomie](https://github.com/rohan-patnaik/roomie) : Install Linux next to Windows without a USB stick. Pick a system, choose how much space it gets, click Install.
-- 🚌 [Hydebus](https://hydebus.in) — Hyderabad's airport bus, cracked: your nearest Pushpak stop, the next departure, the real fare and a cab to the stop in seconds. Free, no login.
-- 🔍 [BiteInsight](https://biteinsight.web.app/) — Scan any packaged food in India and see what's really inside, graded at a glance. Works fully offline.
+- 🚌 [Hydebus](https://hydebus.in) — Catch Hyderabad's airport bus like a local: nearest stop, next bus, real fare.
+- 🔍 [BiteInsight](https://biteinsight.web.app/) — Scan any Indian food label for an instant nutrition grade, fully offline.
 - 💛 [Yoke](https://github.com/rohan-patnaik/Yoke) — Control your Linux desktop by voice or text with Gemini 4 Live and Gemini Decision 2. Built for Hyprland.
 - 👄 [LipType](https://github.com/rohan-patnaik/LipType) — Turn lip movements in muted videos into editable English captions, right on your computer.
 - <img src="assets/codebloom-logo.png" width="18" height="18" alt="Codebloom" align="absmiddle"> [Codebloom](https://github.com/rohan-patnaik/codebloom) : See any codebase bloom into a mind map, with call arrows across files. On VS Code, Open VSX & JetBrains.
